@@ -1,0 +1,103 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    height: 100vh;
+    background: linear-gradient(120deg, #667eea, #764ba2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.chat-box {
+    width: 400px;
+    height: 580px;
+    background: rgba(255,255,255,0.18);
+    backdrop-filter: blur(14px);
+    border-radius: 24px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 30px 60px rgba(0,0,0,0.25);
+}
+
+.chat-header {
+    padding: 16px;
+    background: linear-gradient(135deg, #ff512f, #dd2476);
+    color: white;
+    font-weight: bold;
+    border-radius: 24px 24px 0 0;
+}
+
+.chat-header span {
+    display: block;
+    font-size: 12px;
+    opacity: 0.9;
+}
+
+.chat-body {
+    flex: 1;
+    padding: 16px;
+}
+
+.bubble {
+    max-width: 75%;
+    padding: 14px 18px;
+    margin-bottom: 14px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+.bot {
+    background: #fff;
+    color: #333;
+    border-bottom-left-radius: 6px;
+}
+
+.user {
+    background: linear-gradient(135deg, #36d1dc, #5b86e5);
+    color: white;
+    margin-left: auto;
+    border-bottom-right-radius: 6px;
+}
+
+/* CSS TYPING EFFECT */
+.typing-text span::before {
+    content: "Hello! How can I assist you?";
+    animation: chatText 12s infinite;
+}
+
+@keyframes chatText {
+    0% { content: "Hello! How can I assist you?"; }
+    33% { content: "I can help with coding and UI design."; }
+    66% { content: "This chat UI uses only HTML and CSS."; }
+    100% { content: "Hello! How can I assist you?"; }
+}
+
+/* Footer */
+.chat-footer {
+    padding: 14px;
+    display: flex;
+    gap: 10px;
+}
+
+.chat-footer input {
+    flex: 1;
+    padding: 12px;
+    border-radius: 22px;
+    border: none;
+    outline: none;
+}
+
+.chat-footer button {
+    padding: 12px 18px;
+    border-radius: 22px;
+    border: none;
+    background: linear-gradient(135deg, #ff512f, #dd2476);
+    color: white;
+    opacity: 0.6;
+    cursor: not-allowed;
+}
